@@ -1,4 +1,5 @@
 import { useState, useCallback, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import InputPanel from './components/InputPanel';
 import OutputPanel from './components/OutputPanel';
 import { parseWKT } from './algorithm/wktParser';
@@ -120,6 +121,7 @@ export default function App() {
           </div>
         </div>
       </div>
+      <Analytics />
     </div>
   );
 }
